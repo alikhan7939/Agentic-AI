@@ -1,0 +1,5 @@
+.env
+research
+*.env 
+.agents
+.claude
